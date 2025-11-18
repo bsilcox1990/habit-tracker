@@ -2,7 +2,7 @@ import type {Habit} from "../types/Habit";
 
 interface HabitItemProps {
     habit: Habit;
-    onToggle: (id: string) => void;
+    onToggle: (id: number) => void;
 }
 
 export default function HabitItem ({habit, onToggle}: HabitItemProps) {

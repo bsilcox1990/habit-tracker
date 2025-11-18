@@ -1,5 +1,5 @@
 export interface Habit {
-    id: string;
+    id: number;
     name: string;
     completedToday: boolean;
 }
