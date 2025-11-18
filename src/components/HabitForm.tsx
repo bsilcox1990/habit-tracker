@@ -1,6 +1,10 @@
 import { useState } from "react"
 
-export default function HabitForm(){
+interface HabitFormProps {
+    onAdd: (title: string) => void;
+}
+
+export default function HabitForm({onAdd}: HabitFormProps){
     const [habit, setHabit] = useState("");
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -8,7 +12,9 @@ export default function HabitForm(){
     }
 
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-        e.preventDefault;
+        e.preventDefault();
+        onAdd(habit);
+        setHabit("");
     }
 
     return(

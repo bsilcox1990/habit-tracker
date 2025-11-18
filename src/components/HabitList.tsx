@@ -3,7 +3,7 @@ import type { Habit } from "../types/Habit";
 
 interface HabitListProps {
     habits: Habit[];
-    onToggle: (id: number) => void;
+    onToggle: (id: string) => void;
 }
 
 export default function HabitList({habits, onToggle}: HabitListProps) {
